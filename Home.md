@@ -160,4 +160,20 @@ one day more blogs to come!!
             </tr>
         </tbody>
         <tbody></tbody>
+    </table> 
+
+<div class="asd">
+    <table>
+        <tbody></tbody>
+        <tbody>
+            <tr>
+                <td><a href="https://www.wcofun.com/ikki-tousen-episode-1-english-dubbed"><img src="https://pbs.twimg.com/media/FEmqD7wUYAIRIbc?format=jpg&name=small" style="height: 72px; width: 75px;" title="Super Saiyan
+"></a></td>
+                <td>
+                    <h3><a href="https://ikkitousen.fandom.com/wiki/Chapter_1">Hakufu Sonsaku&nbsp;</a></h3>
+                    <p>IKKITOUSEN</p>
+                </td>
+            </tr>
+        </tbody>
+        <tbody></tbody>
     </table>
