@@ -1,4 +1,4 @@
-I am making manga and putting LF2 modified game in this page check all the links and bio
+https://www.youtube.com/watch?v=y5SR4CaVR0k I am making manga and putting LF2 modified game in this page check all the links and bio
 been breaking my head to make a lf2 character and making a epic manga want to have my own anime
 one day more blogs to come!! https://www.youtube.com/watch?v=IeFW8uJInS8
 
