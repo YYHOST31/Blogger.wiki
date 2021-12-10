@@ -123,7 +123,7 @@ one day more blogs to come!!
 "></a></td>
                 <td>
                     <h3><a href="https://www.youtube.com/watch?v=6sdzeiN8dsQ">Sympathy for Mr Vengeance!!&nbsp;</a></h3>
-                    <p>Deaf-mute Ryu (Shin Ha-kyun) has just been fired from his job in a Seoul, South Korea, factory, and the timing couldn't be worse. His sister (Im Ji-eun) is suffering from kidney trouble, and she needs a transplant that Ryu himself can't provide. Ryu and his girlfriend (Bae Doona) then kidnap the daughter of wealthy tycoon Park (Song Kang-ho) to raise the money, but an unexpected disaster strikes, and Park launches a bloody quest for revenge that leaves many dead and puts Ryu's life in danger.</p>
+                    <p>Shin Ha Kyun</p>
                 </td>
             </tr>
         </tbody>
